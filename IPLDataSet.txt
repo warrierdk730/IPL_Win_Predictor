@@ -1,0 +1,27 @@
+About Dataset
+🏏 IPL Complete Dataset 2008–2024
+This dataset covers 17 seasons of IPL (2008–2024) sourced from Cricsheet's official ball-by-ball records, aggregated to innings-level with engineered features ready for ML and analytics.
+
+📦 What's Included (28 Features)
+Match Info:
+
+match_id, date, season, venue, city
+team1, team2, toss_winner, toss_decision, winner
+player_of_match, toss_win_match_win
+Innings Stats:
+
+innings, batting_team, bowling_team
+total_runs, extras, wickets, balls_bowled
+boundaries_4, boundaries_6, dot_balls
+run_rate, dot_ball_pct, extras_pct
+Phase-wise Features:
+
+powerplay_runs, powerplay_wickets (overs 1–6)
+death_over_runs, death_over_wickets (overs 16–20)
+💡 Use Cases
+🏆 Match win prediction (ML classification)
+📊 Team performance analysis across seasons
+🎯 Toss impact study
+📈 Season-wise batting/bowling trends
+⚡ Powerplay vs death overs analysis
+🏟️ Venue-wise performance comparison
