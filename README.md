@@ -166,6 +166,34 @@ jupyter
 ---
 
 ## 📄 Dataset Source
+## 📊 Power BI Dashboard — IPL Analytics
+
+A 2-page interactive Power BI dashboard built on ball-by-ball/match-level IPL data (2008–2024, ~1,095 matches), covering team performance, toss impact, and player/venue insights.
+
+**Page 1 — Overview**
+- KPI cards: Total Matches, Total Runs, Total Sixes, Total Fours, Total Wins
+- Total Wins by Team
+- Matches per Season (2008–2024)
+- Toss Decision Split (bat vs field)
+- Slicers: Season, Venue
+
+![Dashboard Overview](assets/ipl_overview.png)
+
+**Page 2 — Match & Player Insights**
+- Avg Powerplay Runs by Team
+- Total Matches by Venue (Top 10)
+- Most Player of the Match Awards (Top 10)
+- Match Results table — season, teams, venue, winner
+
+![Match & Player Insights](assets/ipl_match_player_insights.png)
+
+**Built with:**
+- Power Query cleanup, including standardizing franchise renames across 4 columns (batting_team, bowling_team, toss_winner, winner) — e.g. merging Delhi Daredevils into Delhi Capitals, Kings XI Punjab into Punjab Kings — verified with Group By before and after
+- Custom DAX measures, including a distinct-match win counter (`CALCULATE(DISTINCTCOUNT(match_id), winner = SELECTEDVALUE(batting_team))`) to correctly attribute wins per team despite each match spanning two rows in the source data
+- Interactive page navigation
+
+> Note: Dashboard built and run locally in Power BI Desktop.
+
 
 [IPL Complete Dataset 2008–2024 — Cricsheet](https://cricsheet.org/)  
 *17 seasons of ball-by-ball IPL data aggregated to innings-level with engineered phase-wise features.*
